@@ -1,10 +1,9 @@
 # Hi 👋, I'm Yajur Harit  
-Computer Science and Engineering Student | Full Stack Developer | AI & ML Enthusiast  
+Computer Science and Engineering graduate | Full Stack Developer | AI & ML Enthusiast  
 
 ---
 
-## 👨‍💻 About Me  
-💻 Final-year Computer Science Engineering student at **Chitkara University** (CGPA: 8.76)  
+## 👨‍💻 About Me   
 🔭 Passionate about building **full-stack applications** and exploring **AI-driven solutions**  
 🚀 Actively seeking opportunities to **contribute, learn, and grow**  
 🌱 Currently exploring **DevOps, Machine Learning, and Cloud technologies**  
